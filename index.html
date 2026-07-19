@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Lumière Éclat | Premium Luxury Beauty Salon & Spa 2026</title>
+    <meta name="description" content="Experience the pinnacle of beauty and wellness at Lumière Éclat. Award-winning luxury salon services including high-end hair styling, rejuvenating skincare, and bridal makeovers.">
+    <meta name="keywords" content="luxury beauty salon, premium ladies parlour, bridal makeover, professional skincare, hair spa, Lumière Éclat, 2026 beauty trends">
+    <meta name="author" content="MK Web Studio">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lumiere-eclat.com/">
+    <meta property="og:title" content="Lumière Éclat | Premium Luxury Beauty Salon">
+    <meta property="og:description" content="Redefining elegance with advanced aesthetic treatments and personalized care.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Lumière Éclat | Premium Luxury Beauty Salon">
+    <meta property="twitter:description" content="Redefining elegance with advanced aesthetic treatments.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- JSON-LD Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Lumière Éclat",
+      "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035",
+      "@id": "",
+      "url": "https://lumiere-eclat.com",
+      "telephone": "+1234567890",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Elegance Boulevard, Fashion District",
+        "addressLocality": "Paris",
+        "postalCode": "75001",
+        "addressCountry": "FR"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- 1. Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-logo">L<span>É</span></div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <p>Crafting Elegance...</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- 2. Sticky Navigation -->
+    <header class="main-header" id="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <span class="logo-text">LUMIÈRE <span class="accent">ÉCLAT</span></span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Gallery</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a href="#contact" class="btn-primary-sm">Book Now</a>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 3. Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere sphere-1"></div>
+            <div class="gradient-sphere sphere-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content reveal-fade">
+                <span class="hero-subtitle">The Art of Sophistication</span>
+                <h1 class="hero-title">Where Science Meets <span class="gradient-text">Timeless Beauty</span></h1>
+                <p class="hero-description">
+                    Step into a sanctuary of luxury. We blend cutting-edge aesthetic technology with traditional artistry to unveil your most radiant self. Experience the 2026 standard of premium self-care.
+                </p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn-primary ripple">Our Services</a>
+                    <a href="#portfolio" class="btn-secondary">View Gallery</a>
+                </div>
+                <div class="hero-trust">
+                    <p>Trusted by 5,000+ elegant clients worldwide</p>
+                    <div class="rating-stars">
+                        ★★★★★ <span>(5.0/5.0)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image reveal-zoom">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=800" alt="Premium Beauty Treatment" class="main-img">
+                    <div class="floating-card card-1">
+                        <div class="icon-box">✨</div>
+                        <div>
+                            <h4>100% Organic</h4>
+                            <p>Premium Products</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="icon-box">🏆</div>
+                        <div>
+                            <h4>Top Rated</h4>
+                            <p>Award Winning Spa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- 4. Trusted By Section -->
+    <section class="trusted-by">
+        <div class="container">
+            <p class="section-tag center">Our Premium Partners</p>
+            <div class="brand-slider">
+                <div class="brand-track">
+                    <div class="brand-item">CHANEL</div>
+                    <div class="brand-item">Dior</div>
+                    <div class="brand-item">L'ORÉAL</div>
+                    <div class="brand-item">ESTÉE LAUDER</div>
+                    <div class="brand-item">VOGUE</div>
+                    <div class="brand-item">LANCÔME</div>
+                    <!-- Duplicate for infinite effect -->
+                    <div class="brand-item">CHANEL</div>
+                    <div class="brand-item">Dior</div>
+                    <div class="brand-item">L'ORÉAL</div>
+                    <div class="brand-item">ESTÉE LAUDER</div>
+                    <div class="brand-item">VOGUE</div>
+                    <div class="brand-item">LANCÔME</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. About Company -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-img reveal-slide-left">
+                <div class="glass-morph-bg"></div>
+                <img src="https://images.unsplash.com/photo-1527799822344-42ad8c04291c?auto=format&fit=crop&q=80&w=800" alt="Salon Interior" class="about-main-img">
+                <div class="experience-badge">
+                    <span class="years">12+</span>
+                    <span class="text">Years of Excellence</span>
+                </div>
+            </div>
+            <div class="about-text reveal-slide-right">
+                <span class="section-tag">Since 2014</span>
+                <h2 class="section-title">The Philosophy of <br>Pure Radiant Beauty</h2>
+                <p class="section-desc">
+                    At Lumière Éclat, we believe that beauty is an intricate balance between inner wellness and outer radiance. Our sanctuary was founded on the principle that every woman deserves a personalized experience that celebrates her unique features.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>Certified Master Estheticians</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>State-of-the-Art Aesthetic Technology</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>Exclusive French Skincare Lines</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>Personalized Consultation & Care</p>
+                    </div>
+                </div>
+                <a href="#contact" class="btn-outline">Discover Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Company Statistics -->
+    <section class="stats">
+        <div class="container stats-container">
+            <div class="stat-card reveal-up">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Global Awards</p>
+            </div>
+            <div class="stat-card reveal-up" data-delay="0.1s">
+                <h3 class="counter" data-target="12000">0</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-card reveal-up" data-delay="0.2s">
+                <h3 class="counter" data-target="24">0</h3>
+                <p>Expert Stylists</p>
+            </div>
+            <div class="stat-card reveal-up" data-delay="0.3s">
+                <h3 class="counter" data-target="98">0</h3>
+                <p>% Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Services -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Our Expertise</span>
+                <h2 class="section-title">Curated Beauty Services</h2>
+                <p class="section-subtitle">A comprehensive suite of treatments designed for the modern woman.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card reveal-up">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=600" alt="Hair Styling">
+                        <div class="service-overlay">
+                            <a href="#" class="btn-view">Details</a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Haute Couture Hair</h3>
+                        <p>Precision cuts, bespoke coloring, and revolutionary protein treatments for silky perfection.</p>
+                        <span class="price-start">Starting from $85</span>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card reveal-up" data-delay="0.1s">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=600" alt="Skin Care">
+                        <div class="service-overlay">
+                            <a href="#" class="btn-view">Details</a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Advanced Aesthetics</h3>
+                        <p>Non-invasive facials, hydra-dermabrasion, and anti-aging therapies using medical-grade serums.</p>
+                        <span class="price-start">Starting from $120</span>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card reveal-up" data-delay="0.2s">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=600" alt="Makeup">
+                        <div class="service-overlay">
+                            <a href="#" class="btn-view">Details</a>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3>Bridal & Glamour</h3>
+                        <p>High-definition makeup for your special day or red-carpet events, tailored to your features.</p>
+                        <span class="price-start">Starting from $150</span>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn">
+                <a href="#pricing" class="btn-primary">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Why Choose Us -->
+    <section class="why-choose-us section-padding">
+        <div class="container why-grid">
+            <div class="why-content reveal-slide-left">
+                <span class="section-tag">The Lumière Edge</span>
+                <h2 class="section-title">Why We Are The <br>Preferred Choice</h2>
+                <div class="accordion">
+                    <div class="accordion-item active">
+                        <div class="accordion-header">
+                            <span class="acc-num">01</span>
+                            <h4>Pioneering Technology</h4>
+                            <span class="acc-icon">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>We utilize the latest AI-driven skin analysis and 2026-gen aesthetic equipment to ensure every treatment is precise and effective.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span class="acc-num">02</span>
+                            <h4>Exquisite Privacy</h4>
+                            <span class="acc-icon">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Our salon features private suites for clients who seek a more discreet and exclusive grooming experience.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span class="acc-num">03</span>
+                            <h4>Eco-Luxury Commitment</h4>
+                            <span class="acc-icon">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>100% cruelty-free, vegan-friendly premium products that deliver high-performance results without compromising ethics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="why-visual reveal-slide-right">
+                <div class="video-placeholder">
+                    <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&q=80&w=800" alt="Quality Service">
+                    <div class="play-btn-ripple">
+                        <div class="play-icon">▶</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Our Process -->
+    <section class="process section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">Your Journey to Radiance</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step reveal-up">
+                    <div class="step-num">01</div>
+                    <h3>Consultation</h3>
+                    <p>Meet our experts for a personalized assessment of your skin and hair goals.</p>
+                </div>
+                <div class="step reveal-up" data-delay="0.1s">
+                    <div class="step-num">02</div>
+                    <h3>Custom Plan</h3>
+                    <p>Receive a bespoke treatment roadmap tailored specifically to your unique needs.</p>
+                </div>
+                <div class="step reveal-up" data-delay="0.2s">
+                    <div class="step-num">03</div>
+                    <h3>The Experience</h3>
+                    <p>Relax in our luxury suites as our master stylists perform their artistic magic.</p>
+                </div>
+                <div class="step reveal-up" data-delay="0.3s">
+                    <div class="step-num">04</div>
+                    <h3>Aftercare</h3>
+                    <p>Ongoing support and premium product recommendations to maintain your glow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Portfolio -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container-fluid">
+            <div class="section-header center">
+                <span class="section-tag">Our Masterpieces</span>
+                <h2 class="section-title">Visual Transformations</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item tall reveal-zoom">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&q=80&w=800" alt="Editorial Look">
+                    <div class="portfolio-info">
+                        <p>Editorial Hair Styling</p>
+                        <h4>Golden Hour Glow</h4>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal-zoom" data-delay="0.1s">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&q=80&w=600" alt="Nail Art">
+                    <div class="portfolio-info">
+                        <p>Luxury Nails</p>
+                        <h4>Minimalist Chrome</h4>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal-zoom" data-delay="0.2s">
+                    <img src="https://images.unsplash.com/photo-1596415901309-42b100f3bc93?auto=format&fit=crop&q=80&w=600" alt="Skin treatment">
+                    <div class="portfolio-info">
+                        <p>Skincare</p>
+                        <h4>Glass Skin Therapy</h4>
+                    </div>
+                </div>
+                <div class="portfolio-item wide reveal-zoom" data-delay="0.3s">
+                    <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&fit=crop&q=80&w=800" alt="Bridal">
+                    <div class="portfolio-info">
+                        <p>Bridal</p>
+                        <h4>The Royal Wedding Look</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Team -->
+    <section class="team section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Meet the Artists</span>
+                <h2 class="section-title">The Hands Behind the Beauty</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal-up">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&q=80&w=600" alt="Expert">
+                    </div>
+                    <div class="team-meta">
+                        <h4>Elena Rodriguez</h4>
+                        <p>Master Hair Architect</p>
+                        <div class="team-social">
+                            <span>IG</span> <span>TW</span> <span>LN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card reveal-up" data-delay="0.1s">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600" alt="Expert">
+                    </div>
+                    <div class="team-meta">
+                        <h4>Dr. Sarah Chen</h4>
+                        <p>Aesthetic Dermatologist</p>
+                        <div class="team-social">
+                            <span>IG</span> <span>TW</span> <span>LN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card reveal-up" data-delay="0.2s">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?auto=format&fit=crop&q=80&w=600" alt="Expert">
+                    </div>
+                    <div class="team-meta">
+                        <h4>Mia Moretti</h4>
+                        <p>Celebrity Makeup Artist</p>
+                        <div class="team-social">
+                            <span>IG</span> <span>TW</span> <span>LN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Pricing -->
+    <section id="pricing" class="pricing section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Investment</span>
+                <h2 class="section-title">Luxury Membership Plans</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card reveal-up">
+                    <h3>Essential Luxe</h3>
+                    <div class="price">$199<span>/mo</span></div>
+                    <ul>
+                        <li>1 Custom Facial Therapy</li>
+                        <li>Luxury Haircut & Styling</li>
+                        <li>10% Off Premium Products</li>
+                        <li>Priority Booking</li>
+                    </ul>
+                    <a href="#" class="btn-outline">Join Now</a>
+                </div>
+                <div class="price-card popular reveal-up" data-delay="0.1s">
+                    <div class="popular-tag">Most Popular</div>
+                    <h3>Radiance Elite</h3>
+                    <div class="price">$399<span>/mo</span></div>
+                    <ul>
+                        <li>2 Advanced Aesthetic Facials</li>
+                        <li>Unlimited Hair Blowouts</li>
+                        <li>Manicure & Pedicure Spa</li>
+                        <li>20% Off Premium Products</li>
+                    </ul>
+                    <a href="#" class="btn-primary">Join Now</a>
+                </div>
+                <div class="price-card reveal-up" data-delay="0.2s">
+                    <h3>Imperial Glow</h3>
+                    <div class="price">$799<span>/mo</span></div>
+                    <ul>
+                        <li>Full Body Rejuvenation</li>
+                        <li>Personal Master Stylist</li>
+                        <li>Private Suite Access</li>
+                        <li>Monthly Concierge Kit</li>
+                    </ul>
+                    <a href="#" class="btn-outline">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Testimonials -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="testimonial-slider">
+                <div class="testimonial-item center">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">Lumière Éclat is not just a salon; it's a transformative experience. Their attention to detail and personalized approach made me feel like royalty. My skin has never looked more radiant.</p>
+                    <div class="tester-info">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100" alt="Client">
+                        <h4>Sophia V.</h4>
+                        <span>Fashion Designer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. FAQ Section (10 Unique Items) -->
+    <section class="faq section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Questions</span>
+                <h2 class="section-title">Frequently Asked</h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">What is the ‘2026 AI Skin Analysis’? <span></span></div>
+                    <div class="faq-answer">It is our proprietary diagnostic tool that uses high-res imaging and AI to detect underlying skin concerns before they surface, allowing for preventive care.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Do I need to book an appointment in advance? <span></span></div>
+                    <div class="faq-answer">While we accept walk-ins for minor services, we highly recommend booking 48 hours in advance for major treatments to guarantee your preferred artist.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Which premium brands do you use for hair coloring? <span></span></div>
+                    <div class="faq-answer">We exclusively use ammonia-free, organic-based formulas from L’Oréal Professionnel Luxe and Kevin Murphy.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Are your bridal packages customizable? <span></span></div>
+                    <div class="faq-answer">Absolutely. We offer bespoke bridal journeys that can include pre-wedding skincare, trials, and on-location services for the wedding day.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">What is your cancellation policy? <span></span></div>
+                    <div class="faq-answer">We require at least 24 hours' notice for cancellations. Late cancellations may incur a 50% service fee.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Do you offer male grooming services? <span></span></div>
+                    <div class="faq-answer">While we specialize in ladies' services, we have a dedicated 'Gentleman’s Corner' for luxury skin and hair treatments.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Is the Imperial Glow membership worth it? <span></span></div>
+                    <div class="faq-answer">The Imperial Glow offers over $1,200 worth of services monthly, plus exclusive access to private events and luxury gifting.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Are your facials safe for sensitive skin? <span></span></div>
+                    <div class="faq-answer">Yes, our estheticians conduct a patch test and skin analysis to select hypoallergenic products for sensitive complexions.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Do you sell the products used during treatments? <span></span></div>
+                    <div class="faq-answer">Yes, our 'Boutique' section carries all the professional lines we use so you can maintain your results at home.</div>
+                </div>
+                <div class="faq-item reveal-up">
+                    <div class="faq-question">Where can I park my vehicle? <span></span></div>
+                    <div class="faq-answer">We provide complimentary valet parking for all our clients at the main entrance of the Fashion District.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. Blog Section -->
+    <section class="blog section-padding">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Insights</span>
+                <h2 class="section-title">Beauty & Wellness Journal</h2>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card reveal-up">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1552664688-cf412ec27db2?auto=format&fit=crop&q=80&w=600" alt="Skin Tips">
+                        <span class="blog-cat">Skincare</span>
+                    </div>
+                    <div class="blog-body">
+                        <span class="date">Oct 12, 2026</span>
+                        <h4>5 Skincare Trends Dominating 2026</h4>
+                        <p>From bio-hacking your glow to the rise of neuro-cosmetics...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card reveal-up" data-delay="0.1s">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&q=80&w=600" alt="Hair Trends">
+                        <span class="blog-cat">Hair</span>
+                    </div>
+                    <div class="blog-body">
+                        <span class="date">Oct 08, 2026</span>
+                        <h4>The Return of Retro-Glamour Hair</h4>
+                        <p>How the 90s blowout got a high-tech modern upgrade...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-box glass-morph reveal-up">
+                <div class="contact-info">
+                    <h2 class="section-title">Let’s Start Your Transformation</h2>
+                    <p>Have questions? Reach out to our concierge team or book your appointment directly.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Elegance Blvd, Fashion District, Paris</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (234) 567 890</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">✉</span>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>concierge@lumiere-eclat.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="business-hours">
+                        <h4>Hours</h4>
+                        <p>Mon - Sat: 09:00 AM - 09:00 PM</p>
+                        <p>Sun: 10:00 AM - 06:00 PM</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Instagram</a>
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">Pinterest</a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject">
+                                <option value="booking">Book Appointment</option>
+                                <option value="membership">Membership Inquiry</option>
+                                <option value="support">General Support</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary ripple">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 17. Google Maps -->
+    <section class="maps-section">
+        <div class="map-placeholder">
+            <!-- Simulated Google Map for demo -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615509614!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca97ef0921008!2sEiffel%20Tower!5e0!3m2!1sen!2sfr!4v1647892154321!5m2!1sen!2sfr" width="100%" height="450" style="border:0; filter: grayscale(1) invert(1);" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- 18. Newsletter -->
+    <section class="newsletter">
+        <div class="container newsletter-content center reveal-up">
+            <h2>Join the Inner Circle</h2>
+            <p>Get exclusive beauty tips and early access to our seasonal offers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 19. Professional Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <a href="#" class="logo">LUMIÈRE <span class="accent">ÉCLAT</span></a>
+                <p>The definitive luxury beauty destination, setting the standards of aesthetic excellence since 2014. Professionalism, artistry, and luxury in every touch.</p>
+                <div class="footer-socials">
+                    <a href="#">FB</a> <a href="#">IG</a> <a href="#">YT</a> <a href="#">PT</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Hair Design</a></li>
+                    <li><a href="#">Skin Aesthetics</a></li>
+                    <li><a href="#">Bridal Makeovers</a></li>
+                    <li><a href="#">Nail Art Studio</a></li>
+                    <li><a href="#">Body Spa</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#pricing">Membership</a></li>
+                    <li><a href="#portfolio">Gallery</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <p>123 Elegance Boulevard,<br>Fashion District, Paris</p>
+                <p>+1 (234) 567 890</p>
+                <a href="mailto:concierge@lumiere-eclat.com" class="footer-email">Email Concierge</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>Copyright © 2026 MK Web Studio. All Rights Reserved.</p>
+                <div class="footer-meta">
+                    <span>Sitemap</span> | <span>Disclaimer</span>
+                </div>
+                <p>Designed & Developed by MK Web Studio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-actions">
+        <a href="tel:+1234567890" class="float-btn call-btn" title="Call Now">
+            <span>📞</span>
+        </a>
+        <a href="https://wa.me/1234567890" class="float-btn whatsapp-btn" title="WhatsApp">
+            <span>💬</span>
+        </a>
+        <button id="back-to-top" class="float-btn top-btn" title="Back to Top">
+            <span>↑</span>
+        </button>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
